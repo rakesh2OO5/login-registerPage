@@ -1,0 +1,42 @@
+* {
+  background: #364935;
+  color: rgb(200, 207, 213);
+}
+form {
+  text-align: center;
+  margin-top: 80px;
+}
+h1 {
+  text-align: center;
+}
+#password {
+  margin-top: 30px;
+  margin-bottom: 30px;
+  height: 26px;
+  width: 190px;
+  border-color: whitesmoke;
+  display: block;
+  margin: auto;
+  margin-top: 10px;
+  margin-bottom: 30px;
+}
+a {
+  color: #79d21396;
+}
+#login {
+  margin-top: 30px;
+}
+button {
+  background: #79d21396;
+  height: 35px;
+  width: 90px;
+}
+#gmail {
+  height: 24px;
+  width: 190px;
+  border-color: whitesmoke;
+  display: block;
+  margin: auto;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
